@@ -2,12 +2,12 @@
 
 Status: working agreement from the 2026-08-21 narrative discussion, revised
 by the 2026-08-22 lean-core ruling in `decision-lean-second-half.md`. Part IV
-currently has five mathematical movements, though final chapter numbers wait
-on the compressed Part III shape. Peano, the direct method, weak compactness
-and the proof of the compact self-adjoint spectral theorem are no longer
-core. The last two movements jointly contain Fourier transform, sampling,
-tempered distributions and fundamental solutions and may still divide when
-the proofs are drafted.
+currently has five mathematical movements, numbered provisionally after the
+six Part III chapters. Peano, the direct method, weak compactness and the
+proof of the compact self-adjoint spectral theorem are no longer core. The
+last two movements jointly contain Fourier transform, sampling, tempered
+distributions and fundamental solutions and may still divide when the
+proofs are drafted.
 
 Eigenfunction expansion now proceeds through systems whose pieces can be
 written down: the complete Fourier case followed by either Legendre as an
@@ -78,8 +78,8 @@ Part III is expected to provide:
   \(L^1\) and \(L^2\) spaces;
 - Hilbert-space geometry, projection, orthonormal systems and Parseval;
 - completeness of the trigonometric system in \(L^2(\mathbb T)\);
-- only the stable-observer or weak-convergence language retained by the
-  final observer-to-distributions audit;
+- the elementary density/extension principle and concrete stability
+  estimates;
 - Hilbert-space Riesz representation;
 - periodic distributions and continuous distributional differentiation.
 
@@ -103,25 +103,25 @@ Fourier inversion demand it. It does not require backfilling Parts I–II.
 
 ## Working five-chapter shape
 
-With Part III ending at Chapter 20, the working shape is:
+With Part III ending at Chapter 19, the working shape is:
 
 | Ch. | Mathematical identity | Short narrative | Main result or experience |
 |---|---|---|---|
-| 21 | **Ordinary Differential Equations** | An instantaneous law becomes a trajectory by exponentiation or iteration. Completeness proves that the nonlinear iteration arrives, while Grönwall controls how errors propagate. | Matrix exponentials; Picard–Lindelöf; continuous dependence. |
-| 22 | **Variational Problems** | Some solutions are not generated forward in time but selected by minimizing length, time or energy. Necessary equations are only half the problem; analysis must also explain why a minimizing function exists. | Euler–Lagrange plus one honest existence theorem; isoperimetric inequality as a major classical payoff. |
-| 23 | **Eigenfunction Expansion** | Fourier modes solve a uniform problem completely. A second explicit system then shows that the method is not peculiar to trigonometric functions before Looking Forward states the general theorem. | Complete Fourier solution; Legendre project or quantum harmonic oscillator. |
-| 24 | **Fourier Transform** | On the whole line the discrete eigenvalues of a compact boundary problem give way to continuously indexed frequencies. Fourier inversion and Plancherel make that continuous decomposition rigorous. | Fourier inversion, Plancherel, the Gaussian, Poisson summation, and exact sampling as a substantial application. |
-| 25 | **Generalized and Fundamental Solutions** | Transforming an equation may require division by a singular multiplier, and point forcing is not a function. Tempered distributions and fundamental solutions allow \(LG=\delta\), after which convolution solves \(Lu=f\). | Fundamental solutions; heat kernel; distributional initial data; smoothing and propagation. |
+| 20 | **Ordinary Differential Equations** | An instantaneous law becomes a trajectory by exponentiation or iteration. Completeness proves that the nonlinear iteration arrives, while Grönwall controls how errors propagate. | Matrix exponentials; Picard–Lindelöf; continuous dependence. |
+| 21 | **Variational Problems** | Some solutions are not generated forward in time but selected by minimizing length, time or energy. Necessary equations are only half the problem; analysis must also explain why a minimizing function exists. | Euler–Lagrange plus one honest existence theorem; isoperimetric inequality as a major classical payoff. |
+| 22 | **Eigenfunction Expansion** | Fourier modes solve a uniform problem completely. A second explicit system then shows that the method is not peculiar to trigonometric functions before Looking Forward states the general theorem. | Complete Fourier solution; Legendre project or quantum harmonic oscillator. |
+| 23 | **Fourier Transform** | Countable modes on the circle give way to continuously indexed frequencies on the line. Fourier inversion and Plancherel make that continuous decomposition rigorous. | Fourier inversion, Plancherel, the Gaussian, Poisson summation, and exact sampling as a substantial application. |
+| 24 | **Generalized and Fundamental Solutions** | Transforming an equation may require division by a singular multiplier, and point forcing is not a function. Tempered distributions and fundamental solutions allow \(LG=\delta\), after which convolution solves \(Lu=f\). | Fundamental solutions; heat kernel; distributional initial data; smoothing and propagation. |
 
-This is a five-chapter planning structure, not a promise that Chapters 24
-and 25 will remain only two chapters. If Fourier inversion, Plancherel,
+This is a five-chapter planning structure, not a promise that Chapters 23
+and 24 will remain only two chapters. If Fourier inversion, Plancherel,
 sampling, tempered distributions and fundamental solutions cannot be given
 adequate room, this final pair may become three chapters. The plan should
 expand rather than compress proofs into a survey.
 
 ---
 
-## Chapter 21 — Ordinary Differential Equations
+## Chapter 20 — Ordinary Differential Equations
 
 ### Mathematical story
 
@@ -203,7 +203,7 @@ The chapter should not become a catalogue of dynamical systems.
 
 ---
 
-## Chapter 22 — Variational Problems
+## Chapter 21 — Variational Problems
 
 ### Mathematical story
 
@@ -286,7 +286,7 @@ delivers a major theorem of classical geometry.
 
 ---
 
-## Chapter 23 — Eigenfunction Expansion
+## Chapter 22 — Eigenfunction Expansion
 
 ### The governing narrative
 
@@ -295,16 +295,16 @@ The Fourier basis is already known to be complete. Applying it to a uniform
 string turns a partial differential equation into independent ordinary
 differential equations, so the solution appears almost immediately.
 
-The chapter then changes the physical or mathematical problem. Variable
-density, tension or potential destroys the explicit Fourier modes. The
-question becomes:
+The chapter then asks whether this way of thinking is peculiar to sines and
+cosines:
 
-> Can analysis prove that a complete system of modes still exists when we
-> cannot write those modes down?
+> Can we construct another complete family of modes by hand and watch the
+> same geometry solve a genuinely different problem?
 
-On the middle route, the compact self-adjoint spectral theorem answers yes.
-The theorem is motivated by the failed explicit method and is spent on the
-same problem before the chapter ends.
+The core answers through one second explicit system. Legendre polynomials
+and the quantum harmonic oscillator remain the two possibilities; the
+chapter should not develop both at full strength. The general theorem that
+produces nonexplicit systems belongs only in Looking Forward.
 
 ### Opening Fourier success
 
@@ -337,86 +337,48 @@ A short periodic-distribution section may also:
 This is not a separate Fourier-series chapter. It is an immediate payoff
 from the basis and distribution chapters in Spaces.
 
-### The variable problem
+### The second explicit system
 
-A regular model is
+Two routes remain recorded while their relative narrative weight is
+discussed.
 
-\[
--(pu')'+qu=\lambda wu
-\]
+**Legendre route.** Begin with polynomials on $[-1,1]$, construct the
+Legendre family by Gram–Schmidt or Rodrigues' formula, derive its elementary
+recurrences and differential equation, and calculate several expansions.
+Completeness is paid by polynomial density. This route is especially suited
+to an extended project because every component can be written down and the
+student can reuse geometry already learned in Spaces.
 
-on a compact interval with separated self-adjoint boundary conditions and
-with \(p,w>0\). The natural Hilbert space is \(L^2(w\,dx)\).
-
-The scope should remain regular. Singular endpoints, general oscillation
-theory, Prüfer transformations, and the full classical Sturm–Liouville
-theory are not part of the working plan. Legendre, Hermite, Laguerre and
-Bessel systems should not be claimed as automatic consequences of this
-regular compact-interval theorem.
-
-### Middle route: one compact spectral theorem
-
-The accessible theorem is:
-
-> A compact self-adjoint operator on a Hilbert space has real nonzero
-> eigenvalues of finite multiplicity, with no nonzero accumulation point,
-> and its eigenvectors span the closure of its range orthogonally to its
-> kernel.
-
-The proof can use the Part III machinery directly:
-
-1. maximize a quadratic form on the unit sphere;
-2. take a weakly convergent maximizing subsequence;
-3. use compactness to obtain strong convergence of its image;
-4. prove that the maximizer is an eigenvector;
-5. repeat on orthogonal complements;
-6. prove that the eigenvalues tend to zero and that no part of the range is
-   missed.
-
-It may be pedagogically cleaner to prove the positive case first, since the
-main Green and covariance operators are positive.
-
-### Application through a Green operator
-
-Choose a positive invertible realization of one regular boundary operator,
-or shift it by a positive constant so that its inverse exists. Construct
-that inverse as
+**Harmonic-oscillator route.** Begin with
 
 \[
-(Gf)(x)=\int_a^b G(x,y)f(y)\,dy.
+H=-\frac{d^2}{dx^2}+x^2.
 \]
 
-Prove that the kernel is continuous and symmetric, that \(G\) is compact
-and self-adjoint, and that its eigenfunctions are the eigenfunctions of the
-differential operator with reciprocal eigenvalues. Return to the motivating
-evolution problem and expand the initial data in these modes.
+The Gaussian ground state and the raising/lowering identities generate the
+Hermite functions and their eigenvalues explicitly. Calculations take place
+on Schwartz functions; the chapter does not introduce domain theory for
+unbounded operators. Orthogonality and the eigenvalue calculation are paid
+immediately. Completeness may remain an explicit debt until the Fourier-
+transform chapter, where Fourier uniqueness supplies it.
 
-This is the climax: the Fourier method has been recovered without an
-explicit Fourier basis.
+Whichever route is chosen, the point is not to collect special functions.
+It is to repeat the Fourier pattern once: construct modes, prove
+orthogonality, settle completeness honestly, and use the coordinates on a
+named problem.
 
-### Applications that may justify the difficult theorem
+### Looking Forward: the theorem behind nonexplicit systems
 
-These are a menu, not one chapter's contents.
+State the compact self-adjoint spectral theorem without proof and explain
+what the explicit examples cannot answer: for a variable-coefficient
+boundary problem, how can one know that a complete system exists when its
+members cannot be written down?
 
-1. **Fredholm alternative.** For \(f-\alpha Kf=g\), the eigenfunction
-   expansion gives the exact compatibility condition at resonance.
-2. **Inverse instability.** If \(Ke_n=\lambda_ne_n\) with
-   \(\lambda_n\to0\), inversion divides noisy coefficients by
-   \(\lambda_n\). Compact smoothing therefore produces an unstable inverse.
-3. **Time-frequency concentration.** After the Fourier transform is
-   available, the compact sinc-kernel operator constructs optimally
-   concentrated bandlimited functions. This is the strongest possible
-   later return to the theorem.
-4. **Covariance operators.** A continuous positive covariance kernel gives
-   a compact positive operator and a Karhunen–Loève expansion. This is
-   genuinely infinite-dimensional, whereas finite-sample PCA alone is only
-   finite-dimensional linear algebra. Include it only if the required
-   probability is treated honestly.
-
-The theorem should be retained if it has at least two serious uses, most
-likely the variable boundary problem and either inverse instability or
-time-frequency concentration. If it has only one client, the short route
-may be better.
+For accuracy, connect a differential operator to the theorem through a
+compact shifted inverse or Green operator. Do not call the differential
+operator itself compact. No compact-operator definitions, weak compactness,
+maximizing-sequence proof, Fredholm theory or nonexplicit Sturm–Liouville
+solution enters the core.
 
 ### Classical computation: a periodic Green function
 
@@ -457,30 +419,21 @@ point is not to solve Basel yet again for its own sake. A problem with a
 delta source produces a stronger parameterized identity and lets the book
 look back at an old result from a genuinely new level.
 
-### Short route
-
-If compact spectral theory is cut, retain the precise Fourier solution and
-the periodic Green-function calculation, then merge this material into the
-opening of the Fourier-transform chapter or another neighboring chapter.
-It should not be inflated into a separate periodic Fourier chapter.
-
 ---
 
-## Chapter 24 — Fourier Transform
+## Chapter 23 — Fourier Transform
 
 ### Mathematical story
 
-The preceding chapter concerns operators on a compact interval or circle.
-Their relevant spectra are discrete, and solutions are countable
-eigenfunction sums. On \(\mathbb R\), the formal eigenfunctions
+The preceding chapter uses countable families of modes on a compact interval
+or circle. On \(\mathbb R\), the formal frequency functions
 
 \[
 e^{i\xi x}
 \]
 
-are continuously indexed and do not belong to \(L^2(\mathbb R)\). The
-compact spectral theorem no longer supplies a countable eigenbasis. The
-Fourier transform makes the continuous decomposition rigorous.
+are continuously indexed and do not belong to \(L^2(\mathbb R)\). Fourier
+transformation makes this continuous decomposition rigorous.
 
 ### Core theory
 
@@ -568,7 +521,7 @@ physical space. A clean Hilbert-space proof should establish:
 The Dirac-comb argument may explain spectral replication after the rigorous
 proof, but it should not carry the first proof formally.
 
-### Uncertainty and concentration
+### Uncertainty
 
 After centering in position and frequency, the uncertainty principle takes
 the form
@@ -581,21 +534,6 @@ the form
 \]
 
 with equality precisely for translated, modulated and rescaled Gaussians.
-
-If the compact spectral theorem remains, the time-frequency concentration
-operator on \([-T,T]\),
-
-\[
-(Kf)(x)
-=
-\int_{-T}^{T}
-\frac{\sin\Omega(x-y)}{\pi(x-y)}f(y)\,dy,
-\]
-
-is compact, positive and self-adjoint. Its leading eigenfunction maximizes
-the fraction of energy lying in the chosen frequency band. This constructs
-the optimal functions without elementary formulas and gives the spectral
-theorem a second, mathematically different client.
 
 ### Classical computations and guided explorations
 
@@ -631,15 +569,15 @@ theta identity and sampling are the strongest current core candidates.
 
 ### Expansion warning
 
-Fourier inversion, Plancherel, Poisson summation, sampling, uncertainty and
-time-frequency concentration may not fit honestly in one chapter. If this
-material divides, the new chapter should be organized around a mathematical
-problem such as localization and reconstruction, not presented as a final
-catalogue of applications.
+Fourier inversion, Plancherel, Poisson summation, sampling and uncertainty
+may not fit honestly in one chapter. If this material divides, the new
+chapter should be organized around a mathematical problem such as
+localization and reconstruction, not presented as a final catalogue of
+applications.
 
 ---
 
-## Chapter 25 — Generalized and Fundamental Solutions
+## Chapter 24 — Generalized and Fundamental Solutions
 
 ### Mathematical story
 
@@ -806,9 +744,7 @@ strictly stronger identity and changes the meaning of the computation.
 - one genuine minimization/existence theorem;
 - isoperimetric geometry;
 - wave or heat evolution by modes;
-- one regular nonexplicit eigenfunction expansion, if compact spectral
-  theory survives;
-- inverse instability as a consequence of small eigenvalues;
+- one second explicit mode system after Fourier;
 - Gaussian Fourier analysis and heat flow;
 - Poisson summation and theta;
 - sampling and uncertainty;
@@ -845,28 +781,26 @@ strictly stronger identity and changes the meaning of the computation.
 
 ## Live decisions
 
-1. **Compact spectral theorem:** retain the middle route or take the short
-   Fourier-only route?
-2. **ODE chapter:** Peano through Arzelà–Ascoli, numerical Euler, or both?
-3. **Variations:** prove the quadratic existence theorem by Riesz, by weak
-   minimization, or show both descriptions of the same solution?
+1. **Second explicit system:** make Legendre the extended project and
+   develop the harmonic oscillator in the text, or reverse those weights?
+2. **ODE computation:** does numerical Euler earn a place through its reuse
+   of Grönwall estimates?
+3. **Variations examples:** which classical first-variation example should
+   accompany the fixed quadratic Riesz existence theorem?
 4. **Eigenfunction application:** use the wave equation as the principal
-   uniform and variable string problem, reserving heat for the final
-   chapter?
-5. **Spectral clients:** after the regular boundary problem, is the second
-   client inverse instability, time-frequency concentration, or neither?
-6. **Fourier proof route:** which inversion and Plancherel proofs best reuse
+   uniform problem, reserving heat for the final chapter?
+5. **Fourier proof route:** which inversion and Plancherel proofs best reuse
    the book's integral construction?
-7. **Final pair:** can Fourier transform plus sampling remain one chapter
+6. **Final pair:** can Fourier transform plus sampling remain one chapter
    before Fundamental Solutions, or must those topics occupy three
    chapters?
-8. **Pure-math applications:** which of theta, equidistribution, the
+7. **Pure-math applications:** which of theta, equidistribution, the
    Poisson kernel and Borwein belong in the main text rather than guided
    explorations?
-9. **Final worked equation:** heat as the primary full proof with wave as
+8. **Final worked equation:** heat as the primary full proof with wave as
    contrast, or the reverse?
 
-No decision about Question 7 is needed before drafting. The working plan is
+No decision about Question 6 is needed before drafting. The working plan is
 two chapters, with explicit permission to expand.
 
 ---

@@ -4,11 +4,10 @@ Status: 2026-08-21 architecture revised by the 2026-08-22 lean-core ruling
 in `decision-lean-second-half.md`. Arzelà–Ascoli and its chapter, weak
 subsequential compactness, and the heavier compactness route are no longer
 core. The new space budget asks students to inhabit only continuous-function
-spaces, the $L^1/L^2$ family, and distribution spaces if possible. The exact
-observer-to-distributions joint remains open, so final chapter numbering is
-deliberately postponed. Section
-lists below are planning sketches, not approved outlines. Chapter names are
-content labels, NOT title candidates.
+spaces, the $L^1/L^2$ family, and distribution spaces if possible. The
+working six-chapter architecture and direct route to distributions were
+recorded on 2026-08-22. Section lists below are planning sketches, not
+approved outlines. Chapter names are content labels, NOT title candidates.
 
 Old sources consulted and superseded at shape level:
 
@@ -158,7 +157,7 @@ The present audit finds no major missing prerequisite.
 | Substitution and integration by parts | Part II, The Calculus | Convolution changes of variables; orthogonality; distributional derivatives | Secure. |
 | Licensed term-by-term operations on power series, plus the explicit differentiation failure | Part II, The Calculus | The long limits-and-derivatives thread | Secure; the failure has now been added to the plan. |
 | Sine, cosine, periodicity and their basic calculus | Part II, Elementary Functions | Circle, trigonometric coordinates and periodic distributions | Secure. Complex notation can be introduced later. |
-| Polynomial interpolation | Part II Functions candidate | Lagrange coordinates and quadrature | Desirable as a return, not a prerequisite: Chapter 18 can introduce it if the Part II candidate is cut. |
+| Polynomial interpolation | Part II Functions candidate | Possible later polynomial-coordinate examples | Desirable as a return, not a prerequisite; its later placement is not settled. |
 
 Two small drafting checks follow from this table:
 
@@ -190,37 +189,42 @@ when $x'=Ax$ supplies the motivation.
 
 ## Revised working shape
 
-The old seven-chapter shape is superseded. The table records five provisional
-mathematical movements, not a final chapter count; numbering waits on the
-decision about whether the observer bridge is a section or a chapter.
+The old seven-chapter shape is superseded. The current working architecture
+has six chapters. The two linear-algebra chapters remain separate because
+geometry and completeness of a coordinate system carry different conceptual
+loads. Density and extension are not a separate chapter: their elementary
+theorem belongs in **Completing Spaces** and their language recurs
+thereafter. These are working content labels, not final titles.
 
 | Ch. | Working identity | One- or two-sentence narrative | Principal climax |
 |---|---|---|---|
-| 14 | **Functions Become Points** | A sequence of functions cannot be understood by watching one input at a time. We choose distances on whole functions, recover the grammar of convergence and completeness, and discover that different distances create genuinely different worlds. | $C[a,b]$ is complete in the sup distance but incomplete in the integral distance; the analogy with $\mathbb Q\subset\mathbb R$ becomes the recurring model. |
-| 15 | **The Integral Under Limits** | The old integral is not closed under the limits analysis naturally produces. Starting from the integral already earned in Part II, the Daniell construction enlarges its domain precisely enough to make monotone limits and then dominated limits legitimate. | MCT and DCT turn formerly dangerous interchanges into theorems. |
-| 16 | **The World the Integral Creates** | Extending the integral changes what counts as zero, distance and even equality. Almost-everywhere identification and completion produce the $L^1/L^2$ world, while density of simple functions keeps that world calculable. | $L^1$ completes integral distance; $L^2$ adds Hilbert geometry without abandoning its dense elementary core. |
-| 18 | **Choosing the Right Coordinates** | A basis is a dense coordinate system, not merely a way to name a function: finite combinations are calculable and completeness says they approximate the whole space. Projection and orthogonality turn approximation and equations into scalar arithmetic. | Fourier completeness makes finite trigonometric calculations control all of $L^2(\mathbb T)$. |
-| 19–20 joint open | **Observers to Beyond Functions** | Stable numerical measurements motivate Riesz only to the extent it serves the chosen $L$-world; concentrating functions then force smooth tests and distributions. No weak compactness theorem intervenes. | Distributional differentiation is continuous; periodic jumps acquire delta terms. |
+| 14 | **Spaces** | A function becomes a point. Competing distances recover the grammar of convergence and completeness and show that different notions of closeness create different worlds. | $C[a,b]$ is complete in the sup distance but incomplete in the integral distance; the analogy with $\mathbb Q\subset\mathbb R$ becomes the recurring model. |
+| 15 | **Completing the Integral** | The old integral is not closed under the limits analysis naturally produces. The Daniell construction enlarges its domain enough to make monotone and dominated limits legitimate. | MCT and DCT turn formerly dangerous interchanges into theorems. |
+| 16 | **Completing Spaces** | Almost-everywhere identification and norm completion produce the $L^1/L^2$ world. A dense calculable core and one stability theorem explain how familiar operations survive completion. | $L^1$ and $L^2$ are complete, while simple or smooth functions remain dense. |
+| 17 | **Infinite-Dimensional Geometry** | The $L^2$ inner product turns approximation into geometry. Projection and Riesz show that best approximations and stable scalar observations are represented inside the space. | Hilbert projection and Riesz representation. |
+| 18 | **From Coordinates to the Whole Space** | Finite coordinate systems make calculus, sampling and integration explicit; the infinite-dimensional question is whether finite combinations are dense. Bessel, Parseval and Fourier completeness carry those calculations into the whole periodic $L^2$ world. | Gauss–Legendre quadrature remains a live finite-dimensional payoff; trigonometric polynomials are dense in $L^2(\mathbb T)$ and Fourier series converge in norm. |
+| 19 | **Beyond Functions** | Concentrating functions have stable effects on smooth probes without converging to a function. Taking those observations as the object produces distributions and makes differentiation continuous. | Distributional differentiation is continuous; periodic jumps acquire delta terms. |
 
 The part has three larger movements:
 
-1. **Closeness creates worlds** (Chs 14–16): metric grammar, then the
-   integral's forced extension and the complete spaces it creates.
-2. **Infinite dimensions require coordinates:** a short escape example
-   breaks finite-dimensional intuition, then useful coordinates are chosen
-   for a purpose. No separate compactness chapter is built.
-3. **Observation enlarges existence:** stable measurements lead as directly
-   as possible to generalized objects beyond functions.
+1. **Closeness creates worlds** (Chs 14–16): metric grammar, the integral's
+   forced extension, and the complete spaces that remain accessible through
+   dense simple classes.
+2. **Geometry and coordinates make those worlds calculable** (Chs 17–18):
+   projection and Riesz first, then the separate question of whether chosen
+   coordinates reach the whole space.
+3. **Observation enlarges existence** (Ch 19): concentrating sequences lead
+   directly from functions to distributions, without a weak-convergence
+   chapter between them.
 
-Chapters 15 and 16 retain distinct provisional climaxes: one changes the
-operation and the other discovers the space created by that change. The
-observer/distribution boundary remains deliberately unsettled. See
+Chapters 15 and 16 retain distinct climaxes: one changes the operation and
+the other discovers the space created by that change. See
 `decision-lean-second-half.md` for the discarded seven-chapter route and
 the conditions under which it might return.
 
 ---
 
-## Chapter 14 — Functions Become Points
+## Chapter 14 — Spaces
 
 ### Narrative
 
@@ -287,15 +291,15 @@ directly to the next chapter: **what completion does the integral demand?**
   are equivalent.
 - No matrix or bounded-operator exponential. Matrix exponentials require
   only a submultiplicative norm and completeness of a finite matrix space,
-  not the compactness material of Chapter 17; their motivating equation
-  belongs in Solutions.
+  not infinite-dimensional geometry; their motivating equation belongs in
+  Solutions.
 - The contraction mapping theorem may be recalled abstractly as a compact
   example of completeness, but Picard's theorem and other equation-driven
   uses belong in Solutions.
 
 ---
 
-## Chapter 15 — The Integral Under Limits
+## Chapter 15 — Completing the Integral
 
 ### Narrative
 
@@ -362,7 +366,7 @@ integral has created?**
 
 ---
 
-## Chapter 16 — The World the Integral Creates
+## Chapter 16 — Completing Spaces
 
 ### Narrative
 
@@ -394,13 +398,21 @@ which world completion creates.
    summable subsequence/series argument. Establish that continuous (or
    suitably simple) functions are dense, so $L^1$ is genuinely the
    completion foreshadowed in Chapter 14.
-5. **Different powers see different errors—but only as needed.** Develop
+5. **Stable operations follow dense classes.** Prove once that if $D$ is
+   dense in $X$, $Y$ is complete, and a linear map $T:D\to Y$ satisfies
+   $\|Tf-Tg\|\le C\|f-g\|$, then $T$ extends uniquely to $X$. Present this
+   as the function-space return of extending a stable construction from
+   finite decimals or rationals to real numbers. The student-facing core is
+   the estimate and the Cauchy-sequence proof, not a theory of operator
+   spaces. Use the integral as the immediate example and contrast it with
+   differentiation, which is unstable in the sup norm.
+6. **Different powers see different errors—but only as needed.** Develop
    $L^1$ as the completed integral world and $L^2$ as the indispensable
    geometric destination. General $L^p$, Hölder and Minkowski enter only
    when an identified later argument uses them; otherwise they are a brief
    generalization or GE. This is an introductory analysis book, not a
    first course in the full $L^p$ scale.
-6. **Regularization.** On the circle or away from endpoints, convolution
+7. **Regularization.** On the circle or away from endpoints, convolution
    with a smooth approximate identity turns rough functions into smooth
    ones and converges in the relevant norm. Immediate payoff: smooth
    functions are dense. Long door: the same concentrated kernels will
@@ -411,6 +423,8 @@ which world completion creates.
 - Null sets, almost-everywhere equality and quotient points.
 - Measure as a consequence of the integral.
 - Completeness of $L^1$ and $L^2$.
+- Density plus the one bounded-extension theorem, expressed through a
+  concrete stability estimate rather than a catalogue of operators.
 - Only the inequalities and general $L^p$ statements with named clients;
   $p=1,2,\infty$ are the load-bearing cases, and even that notation should
   not force a survey.
@@ -434,6 +448,9 @@ not build a separate compactness chapter around that warning.
   deferred unless a named later theorem genuinely requires them.
 - General Sobolev spaces belong beyond the present core. Their governing
   idea may be foreshadowed when derivative-sensitive norms appear.
+- Do not develop operator norms, Banach spaces of operators, closed-operator
+  theory or a catalogue of bounded maps. The longer operator list is an
+  author audit, not student-facing content.
 
 ---
 
@@ -451,170 +468,129 @@ recorded in `decision-lean-second-half.md`.
 
 ---
 
-## Chapter 18 — Choosing the Right Coordinates
+## Chapter 17 — Infinite-Dimensional Geometry
 
 ### Narrative
 
-The motivating question is practical:
-
-> **Which coordinates make the task we care about easy?**
-
-A good basis can make differentiation a shift, sampling a coordinate read,
-integration a weighted sum, or a differential operator a multiplication.
-The chapter develops geometry only because projection answers the concrete
-problem of best approximation.
+Completion has produced $L^2$, but completeness alone does not tell us how
+to approximate one point by simpler ones. The inner product supplies
+angles, perpendicularity and nearest points. The finite-dimensional picture
+survives far enough to prove projection and Riesz, but not so far that
+bounded sequences must have convergent subsequences.
 
 ### Proposed movement
 
-1. **Coordinates are chosen for a job.** Begin in polynomial spaces.
-   Monomial coefficients make differentiation and antidifferentiation
-   arithmetic; Lagrange coordinates are sampled values; integrating the
-   Lagrange basis produces quadrature weights. “Basis” is motivated before
-   orthogonality.
-2. **Geometry produces best approximation.** Define inner products,
-   orthogonality and norm; prove Cauchy–Schwarz and Pythagoras; use
-   Gram–Schmidt and finite-dimensional projection to find the closest
-   approximation in a chosen subspace.
-3. **Orthogonal polynomial coordinates.** Gram–Schmidt on
-   $1,x,x^2,\ldots$ produces Legendre polynomials. Their coefficients
-   separate the mean from higher-order information, and projection gives
-   the best mean-square polynomial approximation.
-4. **Integration as a coordinate problem.** Develop Gauss–Legendre
-   quadrature as the principal set-piece. If $P_n$ is the $n$th Legendre
-   polynomial, divide a polynomial of degree at most $2n-1$ as
-   $p=qP_n+r$; orthogonality kills the first term and interpolation at the
-   roots of $P_n$ integrates the second. Thus $n$ samples integrate every
-   polynomial through degree $2n-1$ exactly.
-5. **Infinite orthogonal coordinates.** In $L^2$, prove Bessel's
-   inequality, characterize complete orthonormal systems, and establish
-   Parseval/norm convergence once density is known. The Hilbert projection
-   theorem may be proved here if the chosen route supports it.
-6. **A gallery governed by tasks, not names.** The core need not develop
-   every family equally:
-   - monomials: differentiation and integration shift coefficients;
-   - Lagrange: samples are coordinates and quadrature weights are
-     integrals of basis functions;
-   - Bernstein: positivity, shape preservation and an integral that reads
-     as an average of coefficients;
-   - Legendre: unweighted $L^2$ approximation and Gaussian quadrature;
-   - Chebyshev: weighted approximation and stable interpolation;
-   - trigonometric/complex exponential: periodic frequency, translation
-     and differentiation;
-   - Haar: locality, jumps and multiscale structure.
-7. **The periodic basis.** Show that trigonometric polynomials are dense
-   (a positive Fejér approximate identity is the natural route if Chapter
-   16 developed convolution), hence obtain $L^2$ convergence and Parseval
-   for Fourier coefficients. Ordinary partial sums need not converge
-   pointwise; that warning supplies material for the observer chapter.
+1. **Geometry in a function space.** Introduce the $L^2$ inner product,
+   Cauchy–Schwarz, Pythagoras and orthogonality through concrete functions.
+2. **Nearest points.** Begin with projection onto a finite-dimensional
+   span, then prove the projection theorem for the one closed subspace form
+   that later arguments need.
+3. **Stable scalar observations.** A linear functional is admitted when an
+   estimate $|F(f)|\le C\|f\|$ makes its stability visible. Evaluation on
+   $C[a,b]$ and integration against a fixed $L^2$ function show that the
+   same formula may be stable in one world and meaningless in another.
+4. **Riesz representation.** Use projection to prove that every continuous
+   linear functional on a Hilbert space is inner product with a unique
+   vector. Spend the theorem on one concrete representation before moving
+   on.
+5. **One broken finite-dimensional intuition.** An orthonormal sequence is
+   bounded but remains pairwise separated. Keep this as a diagnostic, not
+   the opening of a compactness or weak-convergence theory.
 
 ### Main payload
 
-- General bases before orthonormal bases.
-- Inner products, Cauchy–Schwarz, projection, Gram–Schmidt and Bessel.
-- Parseval and the meaning of a complete orthonormal system.
-- Polynomial and trigonometric bases as contrasting choices.
-- A substantial integration payoff, preferably Gaussian quadrature.
-- The governing lesson: **there is no best basis independent of a
-  question.**
-
-### Immediate payoff and exit
-
-The chapter computes something genuinely surprising: $n$ well-chosen
-samples can integrate degree $2n-1$ exactly. Fourier coordinates then give
-the best finite-frequency approximation in $L^2$. But a basis also exposes
-a new paradox: the orthonormal vectors $e_n$ have every fixed coordinate
-tending to zero while their norms remain one. What, exactly, is converging?
-
-### Borders
-
-- The chapter may show that complex exponentials diagonalize periodic
-  differentiation, but it should not yet build the equation-solving
-  machinery around that fact. “The operator chooses its basis” is a
-  Solutions payoff.
-- Full Sturm–Liouville theory is not supportable as a remark masquerading
-  as a theorem. It belongs with spectral solution methods if included.
-- Fourier is present here as geometry, approximation and coordinates—not
-  yet as the universal solver of heat, waves and constant-coefficient
-  equations.
-
----
-
-## Observer bridge — exact chapter status open
-
-### Narrative
-
-Chapter 18 described a function internally through chosen coordinates.
-This chapter turns outward: what numerical measurements can be made
-stably on a space, and what does it mean for every such observer to agree
-that a sequence has arrived?
-
-The old version began with the coordinate paradox and ended with weak
-Hilbert Bolzano–Weierstrass. The latter theorem has been removed. The open
-question is whether the remaining observer material forms a short chapter,
-a section, or the opening movement of distributions.
-
-### Proposed movement
-
-1. **The coordinate paradox.** In $\ell^2$ or an abstract separable
-   Hilbert space, $\langle e_n,e_k\rangle\to0$ for every fixed $k$, while
-   no $e_n$ approaches zero in norm. A sequence can become invisible to
-   every fixed coordinate without losing energy.
-2. **Stable numerical measurements.** Define linear functionals and
-   continuity/boundedness. Stability depends on the surrounding norm:
-   evaluation is continuous on $C[a,b]$ with the sup norm but is not even
-   well-defined on the a.e.-equivalence classes in $L^1$ or $L^2$;
-   integration against a fixed $g$ is continuous in the appropriate
-   $L^p$ setting.
-3. **Continuous observers.** Collect continuous linear functionals only to
-   the extent the chosen $L$-world and the transition to test functions
-   require. Avoid a catalogue of dual spaces.
-4. **Riesz representation in Hilbert space.** Prove that every continuous
-   linear functional on a Hilbert space is $F(x)=\langle x,g\rangle$ for a
-   unique $g$. Thus all stable observers in $L^2$ are correlations with
-   another $L^2$ function.
-5. **Optional short weak bridge.** If the term earns its keep, define weak
-   convergence and compare it with norm convergence using an orthonormal
-   sequence. Introduce no weak compactness theorem and no general weak
-   topology.
-6. **Concentration defeats the present observers.** Narrow unit-mass
-   bumps may not converge in the current function norm, yet
-   $\int \rho_n\varphi$ approaches $\varphi(0)$ for every smooth probe.
-   The measurements converge, but Riesz in $L^2$ cannot supply an $L^2$
-   point representing their limit. This is the exact demand for the final
-   enlargement.
-
-### Main payload
-
-- Continuous linear functionals and dual spaces.
-- Concrete norm-dependence of evaluation and integration functionals.
+- Inner-product geometry, Cauchy–Schwarz and orthogonality.
+- Projection and best approximation.
+- Continuous linear functionals only through concrete stability estimates.
 - Hilbert-space Riesz representation.
-- At most the minimum weak-convergence definition and example that make the
-  distributional transition clearer.
-- No weak subsequential compactness theorem.
-
-### Immediate payoff and exit
-
-Stable observations explain how oscillations or concentration can disappear
-under fixed probes even when norm convergence fails. Concentration supplies
-the essential boundary: all smooth measurements agree on a limit, but the
-limit is not a function in any space yet built. The distribution chapter
-accepts the measurement record itself as the new object.
-
-### Optional larger climax
-
-Uniform Boundedness and the Fourier-divergence application no longer belong
-to this core route. They remain source material for a later functional-
-analysis course.
 
 ### Borders
 
-- No general Hahn–Banach machinery is required for the core.
-- No full identification of duals of every $L^p$ space.
-- No weak compactness theorem or general weak topology.
+- No general Banach-space duality, Hahn–Banach or weak topology.
+- No bounded-operator survey.
+- No weak compactness theorem.
 
 ---
 
-## Chapter 20 — Beyond Functions
+## Chapter 18 — From Coordinates to the Whole Space
+
+### Narrative
+
+Coordinates are first chosen because they make a concrete task easy:
+monomial coefficients make calculus transparent, Lagrange coordinates are
+sample values, and Legendre coordinates turn approximation and integration
+into geometry. The chapter then asks the infinite-dimensional question:
+
+> **Are finite combinations of the calculable coordinates dense?**
+
+This is where density becomes completeness of a coordinate system. Fourier
+is treated completely, not as a formal series whose convergence is promised
+elsewhere.
+
+### Proposed movement
+
+1. **Coordinates are chosen for a job.** Compare a small number of concrete
+   polynomial coordinate systems without making a catalogue:
+   - monomials make differentiation and antidifferentiation arithmetic;
+   - Lagrange coordinates are sampled values, and integrating the Lagrange
+     functions produces quadrature weights;
+   - Legendre coordinates give best mean-square polynomial approximation
+     and lead to Gauss–Legendre quadrature.
+2. **A substantial finite-dimensional payoff.** The Gauss–Legendre argument
+   remains a live set-piece: division by $P_n$ and interpolation at its roots
+   explain why $n$ samples integrate polynomials through degree $2n-1$.
+   Whether this is core text or an extended project remains open.
+3. **Orthogonal coordinates.** Develop finite orthogonal sums,
+   Gram–Schmidt, coefficient formulas and Bessel's inequality.
+4. **What completeness means.** Relate density of finite spans, vanishing
+   orthogonal complement, Parseval and norm convergence. Avoid general
+   Schauder-basis terminology.
+5. **The periodic system.** Use Fejér kernels or another chosen density
+   proof to show that trigonometric polynomials are dense, then obtain
+   $L^2$ Fourier convergence and Parseval.
+6. **Spend the result.** Compute one substantial Fourier consequence and
+   make clear that every calculation began with finite trigonometric sums
+   and reached all of $L^2$ through density and stability.
+7. **The Legendre return remains open.** The finite-degree quadrature story
+   belongs among the live material here. Separately, Legendre may return in
+   Solutions as the second complete eigenfunction system, with polynomial
+   density paying for completeness; the harmonic oscillator remains the
+   competing second-system possibility.
+
+### Main payload
+
+- Orthonormal systems, Bessel and Parseval.
+- A small task-driven set of polynomial coordinates, with
+  Gauss–Legendre quadrature retained as a major live application.
+- Equivalent concrete meanings of completeness for an orthonormal system.
+- Density of trigonometric polynomials and rigorous $L^2$ Fourier
+  convergence.
+- The governing lesson: useful finite coordinates control the complete
+  world precisely when their span is dense.
+
+### Borders
+
+- Fourier is geometry, approximation and coordinates here; equations spend
+  it in Solutions.
+- Do not turn the examples into a survey. Bernstein, Chebyshev and Haar
+  remain possible only if their distinct jobs—positivity, stable
+  interpolation or locality—earn the space.
+- Do not prove a general spectral theorem.
+
+---
+
+## Observer material folded into Beyond Functions
+
+The former observer chapter is removed from the core shape. Riesz belongs
+to Chapter 17. Chapter 19 begins directly with concentrating bumps and their
+effects on smooth probes. It may use the phrase “convergence under every
+test,” but it introduces no general weak-convergence chapter or dual-space
+catalogue. The discarded larger route remains in
+`decision-lean-second-half.md`.
+
+---
+
+## Chapter 19 — Beyond Functions
 
 ### Narrative
 
@@ -685,7 +661,8 @@ a continuous operator need not make every equation solvable.
    They do not approach an ordinary integrable function, but
    $\int\rho_\varepsilon\varphi\to\varphi(a)$ for every smooth periodic
    test $\varphi$.
-2. **Take the observations as the object.** Give $C^\infty(\mathbb T)$ its
+2. **Take the observations as the object.** Recall the stability idea from
+   Chapters 16–17, then give $C^\infty(\mathbb T)$ its
    natural convergence (uniform convergence of every derivative). Define
    a periodic distribution as a continuous linear functional on this test
    space. If desired, replace topological shorthand with the concrete
@@ -741,16 +718,17 @@ forced on us by limits and differentiation.
 ### Exit from Spaces
 
 The reader leaves Part III having learned to make worlds rather than merely
-inhabit them. They can choose a distance, complete an operation's domain,
-recover compactness by adding control or weakening observation, select
+inhabit them. They can choose a distance, complete a space or enlarge an
+operation's domain, retain access through a dense calculable class, select
 coordinates for a task, and accept generalized limits beyond functions.
 
 The final note should look forward rather than pretending the book has
 ended:
 
 > We now possess spaces in which limits exist, approximation is meaningful,
-> geometry supplies coordinates, weak observations recover convergence,
-> and differentiation respects limits. What can we solve with them?
+> geometry supplies coordinates, simple objects remain dense, and
+> differentiation respects generalized limits. What can we solve with
+> them?
 
 ---
 
@@ -766,7 +744,8 @@ Fourier material crosses the part boundary, but its jobs are distinct.
   and Parseval, if the basis chapter carries the full core proposed above;
 - Fejér kernels as positive approximate identities, if used to prove
   density;
-- examples showing that norm, pointwise and weak convergence differ;
+- examples showing that norm, pointwise and convergence under smooth tests
+  differ;
 - periodic distributions as the final new kind of space.
 
 ### Solutions owns
@@ -802,52 +781,36 @@ That gives a strong opening movement for Solutions:
 - microsteps $(I+tA/n)^n\to e^{tA}$;
 - growth, shear and rotation;
 - $e^{it}$ and the rotation matrix as the same phenomenon;
-- bounded operator exponentials;
-- the obstruction posed by unbounded differentiation.
+- the obstruction posed by differentiation, which is not a bounded
+  operation in the ordinary function norms.
 
-Spaces may establish bounded linear maps and the completeness estimates
-needed later. It should not tell the motion story before motion supplies
-the reason.
+Spaces supplies only the elementary stability estimate and extension
+principle needed later. Solutions develops matrix exponentials when motion
+supplies the reason; a general theory of bounded-operator exponentials is
+not part of the core.
 
-## The remaining shape options
+## Shape ruling and remaining flexibility
 
-The old seven-chapter plan has already lost the Arzelà–Ascoli chapter and
-the weak-compactness climax. The remaining questions concern the integral
-pair and the shortest observer-to-distributions route.
+The current six-chapter shape keeps **Completing the Integral** and
+**Completing Spaces** separate: the first closes an operation under the
+limits it should respect, while the second constructs the norm-complete
+world and its density/extension principle. Their repeated use of the word
+“completing” should illuminate this analogy without pretending that the
+Daniell construction is merely Banach completion.
 
-### Option A — merge the integral pair
+**Infinite-Dimensional Geometry** and **From Coordinates to the Whole Space**
+also remain separate provisionally. Projection and Riesz answer how Hilbert
+geometry represents approximation and observations; Bessel, Parseval and
+Fourier completeness answer whether a chosen collection of coordinates
+reaches the whole space. They may be recombined only if the written proofs
+remain spacious enough for both questions to be visible.
 
-If the actual $L^1/L^2$ roster is small enough that Chapter 16 cannot earn
-a separate narrative movement, merge Chapters 15 and 16:
-
-1. Functions Become Points
-2. Completing the Integral and Its World
-3. Choosing the Right Coordinates
-4. Observers and Beyond Functions
-
-The combined chapter would need to move rapidly from Daniell extension
-through MCT/DCT to a.e. equality, $L^1$ completeness and the $L^2$ door.
-Its risk is that one
-chapter must carry both a technically serious construction and the
-conceptual revelation of the space it creates.
-
-### Observer-to-distributions joint
-
-If the functional-analysis route can remain lean, Chapters 19 and 20 form
-a naturally escalating single story:
-
-> stable measurements → Riesz represents observers in the chosen Hilbert
-> world, if $L^2$ is selected → concentration produces a limiting observer
-> not represented by a function → smooth tests and distributions →
-> differentiation commutes with limits.
-
-The risk is now much smaller because weak compactness has been removed. The
-remaining audit is whether even the general definition of weak convergence
-helps the story more than it delays the passage to smooth tests.
-
-Coordinates and observers remain mathematically distinct, but that does not
-force separate chapters. The final count will follow the minimal section
-routes rather than preserve the old symmetry.
+There is no separate density-and-extension chapter. Chapter 16 proves the
+one elementary extension theorem, after which density and stability are a
+refrain rather than new machinery. There is likewise no observer or weak-
+convergence chapter: the small amount of functional language needed for
+Riesz sits in Chapter 17, and Chapter 19 moves directly from concentrating
+functions to smooth tests and distributions.
 
 ## Dependency spine
 
@@ -903,8 +866,9 @@ Specific audits:
 - Banach fixed point as Picard–Lindelöf and genuine ODE theory.
 - Matrix exponentials, linear systems and transformation-generated motion.
 - Gronwall, continuous dependence and numerical methods.
-- Classical calculus of variations, without a new energy space or general
-  existence method under the three-world budget.
+- Classical calculus of variations with the one problem-specific
+  zero-boundary energy completion and a quadratic Riesz existence theorem,
+  but without a Sobolev scale or general direct method.
 - Heat/wave equations, Sturm–Liouville and eigenfunction solution methods.
 - Explicit eigenfunction examples; the general compact spectral theorem is
   Looking Forward only.
@@ -927,12 +891,15 @@ Specific audits:
 
 ## Recorded chapter-count and scope ruling
 
-- The seven-chapter shape is superseded; do not renumber until the final
-  observer-to-distributions route is known.
-- The integral pair may remain two chapters if operation and completed world
-  each sustain a genuine climax.
-- The observer route should be as direct as possible and contains no weak
-  compactness theorem.
+- The working shape has six chapters: Spaces; Completing the Integral;
+  Completing Spaces; Infinite-Dimensional Geometry; From Coordinates to
+  the Whole Space; Beyond Functions.
+- Density and extension live in Completing Spaces and recur throughout;
+  they do not form a seventh chapter.
+- The two geometry/coordinate chapters remain separate unless drafting
+  later shows they can be combined without compression.
+- There is no observer or weak-convergence chapter. The route from $L^1/L^2$
+  to distributions is direct and contains no weak compactness theorem.
 - Students should inhabit continuous-function spaces, the $L^1/L^2$ family,
   and distribution spaces if possible. $L^1$ and $L^2$ should feel like two
   choices of integrability condition inside one construction.
@@ -942,10 +909,9 @@ Specific audits:
 1. **What is the minimal $L^1/L^2$ roster?** Make the two spaces feel like
    instances of one construction and audit every general $L^p$ inequality
    against a named client.
-2. **What is the minimal observer-to-distributions route?** Decide among no
-   general weak-convergence definition, a short definition-and-example
-   bridge, or a combined observer/distribution chapter. Weak
-   Bolzano–Weierstrass is no longer an option in the core.
+2. **How little observer language does Chapter 19 need?** Use convergence
+   under every smooth test concretely; introduce general weak-convergence
+   terminology only if it shortens rather than complicates the argument.
 3. **Where does regularization live?** Current recommendation: at the end
    of the $L^p$ world, with smooth density as the immediate payoff and
    delta as the long return.
@@ -971,10 +937,13 @@ language:
   another?
 - What failure forced the extension of the integral?
 - Why are functions identified almost everywhere in $L^p$?
+- Why does a stable operation on a dense simple class extend to the
+  completed world?
 - How can bounded functions escape when bounded numbers cannot?
-- Why does the best basis depend on the operation or question?
-- What can every stable observer see that a norm may refuse to call
-  convergence?
+- What does it mean for finite orthogonal coordinates to reach the whole
+  space?
+- How can concentrating functions converge under every smooth test without
+  converging to an ordinary function?
 - Why is delta an honest object on the circle even though it is not a
   function?
 - Why do differentiation and limits commute for distributions?

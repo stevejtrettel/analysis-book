@@ -155,28 +155,31 @@ A recurring ledger should record, without forcing final chapter placement:
 - the density theorem connecting them;
 - the operations that extend continuously.
 
-## The observer-to-distributions question remains open
+## Direct route from observations to distributions
 
-This ruling removes the difficult weak-compactness theorem. It does **not**
-yet decide how much weak-convergence language should remain before
-distributions.
+The difficult weak-compactness theorem and the separate observer chapter are
+both removed. Hilbert-space Riesz representation belongs with projection in
+**Infinite-Dimensional Geometry**. The distribution chapter then begins
+directly with concentrating bumps whose integrals against every smooth test
+converge.
 
-The desired direction is as direct a route as possible from the $L^1/L^2$
-world to distributions. Three levels remain available for discussion:
+The text may say that a sequence converges “under every smooth probe.” It
+should introduce general weak-convergence terminology only if a local proof
+is genuinely clearer with the name. No general weak topology, dual-space
+survey or weak compactness theorem enters the route.
 
-1. **Minimal observers.** Introduce continuous linear functionals and prove
-   Hilbert Riesz; move almost immediately to smooth test functions and their
-   duals. Do not install weak convergence as a general theory.
-2. **A short weak bridge.** Define weak convergence, compare it with norm
-   convergence using an orthonormal sequence, and use concentrating bumps to
-   show that the limiting observations need not be represented by an $L^2$
-   function. Prove no weak compactness theorem.
-3. **A combined chapter.** Fold the necessary observer language into the
-   construction of distributions, so every definition is motivated by the
-   generalized limit it immediately creates.
+This is a scope decision rather than a claim that weak convergence is
+unimportant. It protects the direct narrative
 
-No choice among these three is made here. Chapter numbering should not be
-finalized until this joint is settled.
+$$
+L^1/L^2
+\longrightarrow
+\text{concentrating functions}
+\longrightarrow
+\text{smooth probes}
+\longrightarrow
+\text{distributions}.
+$$
 
 ## The $L$-space family
 

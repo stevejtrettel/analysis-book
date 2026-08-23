@@ -7,8 +7,8 @@ blurb: >-
   processes: why we need them, how they fail, and the ideas —
   completeness, convergence, uniformity — that make them safe to use.
 
-# Four parts: Numbers (Ch 1-6), Functions (Ch 7-13), Spaces (Ch 14-20),
-# Solutions (Ch 21-25). The one-semester course this year is Parts I-II.
+# Four parts: Numbers (Ch 1-6), Functions (Ch 7-13), Spaces (Ch 14-19),
+# Solutions (Ch 20-24). The one-semester course this year is Parts I-II.
 # Shape authorities: plan/new/part1-chapters.md, part2-chapters.md,
 # part3-spaces.md, part4-solutions.md, with per-chapter purpose-chN.md
 # files for Parts I-II and plan/new/scope-parts3-4.md for the later half.
@@ -23,11 +23,11 @@ frontmatter:
 parts:
   - title: "Numbers"
     chapters:
-      - part1/practice/index.md
-      - part1/the-axiom/index.md
-      - part1/known-endpoints/index.md
-      - part1/workshop/index.md
-      - part1/theory/index.md
+      - part1/measurement/index.md
+      - part1/completeness/index.md
+      - part1/limits/index.md
+      - part1/convergence/index.md
+      - part1/general-sequences/index.md
       - part1/arithmetic-of-the-infinite/index.md
 
   - title: "Functions"
@@ -42,18 +42,17 @@ parts:
 
   - title: "Spaces"
     chapters:
-      - part3/functions-become-points/index.md
-      - part3/the-integral-under-limits/index.md
-      - part3/the-world-the-integral-creates/index.md
-      - part3/how-functions-escape/index.md
-      - part3/choosing-the-right-coordinates/index.md
-      - part3/what-every-observer-sees/index.md
+      - part3/function-space/index.md
+      - part3/extending-the-integral/index.md
+      - part3/completion/index.md
+      - part3/infinite-dimensional-geometry/index.md
+      - part3/infinite-dimensional-coordinates/index.md
       - part3/beyond-functions/index.md
 
   - title: "Solutions"
     chapters:
-      - part4/ordinary-differential-equations/index.md
+      - part4/differential-equations/index.md
       - part4/variational-problems/index.md
       - part4/eigenfunction-expansion/index.md
       - part4/fourier-transform/index.md
-      - part4/generalized-and-fundamental-solutions/index.md
+      - part4/fundamental-solutions/index.md

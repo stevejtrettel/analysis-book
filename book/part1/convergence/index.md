@@ -1,4 +1,4 @@
-# Convergence {#ch-workshop}
+# Convergence {#ch-convergence}
 
 ## Monotone Convergence, and Direct Certification {#sec-workshop-mct}
 

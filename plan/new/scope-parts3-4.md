@@ -155,7 +155,7 @@ without adding a new abstraction.
 
 ## Part III: restricted routes
 
-### Chapter 14 — Functions Become Points
+### Chapter 14 — Spaces
 
 Core setting:
 
@@ -178,7 +178,7 @@ Keep out:
 - general equivalence of finite-dimensional norms;
 - the theory of Banach algebras and bounded operators.
 
-### Chapters 15–16 — The Integral and the World It Creates
+### Chapters 15–16 — Completing the Integral; Completing Spaces
 
 Core setting:
 
@@ -188,10 +188,19 @@ Core setting:
 - prove the monotone and dominated convergence results actually needed;
 - construct the relevant \(L^1\) and \(L^2\) spaces;
 - explain a.e. equality and completeness.
+- prove one elementary extension theorem: a linear map satisfying
+  $\|Tf-Tg\|\le C\|f-g\|$ on a dense subspace extends uniquely to the
+  completion when its target is complete;
+- use the integral immediately and differentiation in the sup norm as the
+  contrasting failure.
 
 The main new ideas are the extension of the integral and the completed
 spaces it creates. The notation \(L^p\) should not force a systematic survey
 over all \(p\).
+
+The theorem is presented as stability under approximation, not as the
+beginning of bounded-operator theory. Later uses such as Plancherel recall
+it; they do not reopen a general operator catalogue.
 
 Keep out unless a later proof requires it:
 
@@ -217,56 +226,46 @@ as a diagnostic of infinite-dimensional behavior. Do not develop
 equicontinuity, Arzelà–Ascoli or a separate compactness chapter. Peano and
 the compact-operator clients have also left the core.
 
-### Chapter 18 — Choosing the Right Coordinates
+### Chapter 17 — Infinite-Dimensional Geometry
 
 Core setting:
 
-- finite-dimensional projection and Gram–Schmidt;
-- orthonormal systems in \(L^2\);
-- Bessel, Parseval and completeness;
-- a small collection of bases selected by tasks;
-- trigonometric completeness and \(L^2\) Fourier convergence;
-- Gaussian quadrature as a major computational payoff.
+- $L^2$ inner-product geometry;
+- Cauchy–Schwarz, Pythagoras and orthogonality;
+- projection and best approximation;
+- continuous scalar observations through concrete estimates;
+- Hilbert-space Riesz representation.
 
-Keep the gallery functional:
-
-- monomials for differentiation and integration;
-- Lagrange functions for sampling and quadrature;
-- Legendre polynomials for orthogonal approximation and Gaussian
-  quadrature;
-- trigonometric functions for periodicity and differentiation;
-- perhaps one local basis such as Haar.
-
-Chebyshev, Bernstein and further systems should remain only if each performs
-a distinct job. Avoid general Schauder-basis theory, unconditional bases and
-operator-selected bases before an equation demands them.
-
-### Observer bridge — chapter status open
-
-Core setting:
-
-- separable Hilbert spaces;
-- continuous linear functionals;
-- Hilbert-space Riesz representation;
-- only the amount of weak-convergence language that materially shortens the
-  route to distributions.
-
-There is no weak compactness theorem. The live choices are: omit a general
-weak-convergence definition, give one definition and one orthonormal
-example, or fold the observer material directly into distributions.
+Use one orthonormal sequence only to show that boundedness no longer forces
+strong subsequential convergence. Do not turn that diagnostic into weak
+topology or compactness theory.
 
 Keep out:
 
 - general Banach-space duality;
-- Hahn–Banach;
-- Banach–Alaoglu;
-- reflexive-space theory;
-- a survey of weak-star convergence.
+- Hahn–Banach and Banach–Alaoglu;
+- a survey of bounded operators;
+- weak compactness.
 
-The Uniform Boundedness Principle and Fourier divergence lie beyond the
-lean core.
+### Chapter 18 — From Coordinates to the Whole Space
 
-### Chapter 20 — Beyond Functions
+Core setting:
+
+- finite-dimensional coordinates and Gram–Schmidt;
+- Lagrange coordinates and quadrature as a concrete task;
+- Legendre approximation and Gauss–Legendre quadrature as live material;
+- orthonormal systems in \(L^2\);
+- Bessel, Parseval and completeness;
+- trigonometric completeness and \(L^2\) Fourier convergence;
+- one substantial Fourier consequence.
+
+The chapter moves from finite coordinate systems chosen for concrete tasks
+to the question whether finite combinations reach the whole space. Avoid
+general Hamel/Schauder-basis terminology and an indiscriminate gallery of
+special systems. The finite-degree Legendre/quadrature story does not settle
+whether Legendre or Hermite becomes the second complete system in Solutions.
+
+### Chapter 19 — Beyond Functions
 
 Core setting:
 
@@ -282,6 +281,12 @@ distribution space. Avoid a general discussion of locally convex topology.
 Continuity may be phrased through the concrete finite-derivative estimates
 actually used.
 
+There is no intervening observer chapter. Riesz has already appeared in
+Chapter 17; this chapter begins from the direct fact that all smooth probes
+see the same limit of concentrating bumps. General weak-convergence
+terminology is unnecessary unless a particular proof becomes clearer with
+it.
+
 Defer:
 
 - \(\mathcal D'(\mathbb R)\);
@@ -296,7 +301,7 @@ These return in Part IV when equations on the line require them.
 
 ## Part IV: restricted routes
 
-### Chapter 21 — Ordinary Differential Equations
+### Chapter 20 — Ordinary Differential Equations
 
 Core setting:
 
@@ -324,7 +329,7 @@ Keep out:
 - qualitative dynamical-systems theory unrelated to the chapter's
   existence and stability questions.
 
-### Chapter 22 — Variational Problems
+### Chapter 21 — Variational Problems
 
 Core setting:
 
@@ -360,7 +365,7 @@ $C^1$ functions in $\|u'\|_2$ and identify it through the derivative with
 $\{g\in L^2:\int_0^1g=0\}$. The name should situate the example, not
 initiate a survey.
 
-### Chapter 23 — Eigenfunction Expansion
+### Chapter 22 — Eigenfunction Expansion
 
 #### Core lecture route
 
@@ -371,8 +376,8 @@ The chapter is complete at the conceptual level through the Fourier case:
 3. justify convergence and the appropriate energy statement;
 4. show that the basis works because its elements are eigenfunctions of the
    spatial operator;
-5. change to a variable-coefficient problem and show that the explicit
-   Fourier modes disappear.
+5. in Looking Forward, change to a variable-coefficient problem and show
+   that the explicit Fourier modes disappear.
 
 This route gives the chapter's central idea even if the general theorem is
 omitted in lecture.
@@ -388,8 +393,8 @@ Fourier chapter.
 
 #### Second explicit system and Looking Forward
 
-After completing Fourier, develop or assign a second system whose pieces can
-be constructed explicitly:
+After completing Fourier, develop a second system whose pieces can be
+constructed explicitly, possibly at project scale:
 
 - Legendre polynomials as an extended exercise or project, with polynomial
   density proving completeness; or
@@ -412,7 +417,7 @@ Keep out:
 - the claim that all classical orthogonal polynomials follow from the
   regular compact-interval case.
 
-### Chapter 24 — Fourier Transform
+### Chapter 23 — Fourier Transform
 
 Core setting:
 
@@ -436,8 +441,8 @@ Sampling should be proved through the Hilbert basis of
 Dirac comb. The comb may return after the proof to explain aliasing.
 
 Uncertainty is a natural companion because its proof uses only integration
-by parts, Cauchy–Schwarz and Plancherel. Time-frequency concentration is an
-optional second use of compact spectral theory.
+by parts, Cauchy–Schwarz and Plancherel. The nonexplicit time-frequency
+concentration problem is outside the core with compact spectral theory.
 
 Keep out:
 
@@ -452,7 +457,7 @@ Weyl equidistribution, the central-limit result, classical sinc integrals
 and the Borwein integrals should be selected as exercises or guided
 explorations rather than accumulated automatically.
 
-### Chapter 25 — Generalized and Fundamental Solutions
+### Chapter 24 — Generalized and Fundamental Solutions
 
 Core setting:
 
@@ -485,7 +490,7 @@ The notation \(e^{tD^2}\) may appear after the heat solution has been
 constructed. It should summarize the solution rather than substitute for
 it.
 
-Chapters 24 and 25 are provisionally two chapters. They may become three if
+Chapters 23 and 24 are provisionally two chapters. They may become three if
 inversion, Plancherel, sampling, tempered distributions and fundamental
 solutions cannot be proved without crowding. Expansion is preferable to
 technical compression.
@@ -686,14 +691,20 @@ document.
 
 In particular:
 
+- use the six-chapter Part III working shape: Spaces; Completing the
+  Integral; Completing Spaces; Infinite-Dimensional Geometry; Coordinates
+  and the Whole Space; Beyond Functions;
+- put the single density/extension theorem in Completing Spaces and make it
+  a refrain, not a separate chapter or an operator-theory unit;
 - drop the Arzelà–Ascoli chapter and Peano existence;
-- drop weak subsequential compactness and decide how little weak-convergence
-  language is needed before distributions;
+- drop weak subsequential compactness and take the direct smooth-probe route
+  to distributions, using weak terminology only if it later proves locally
+  clarifying;
 - construct distributions carefully only on the circle before adapting the
   idea to Schwartz tests;
 - prove one quadratic variational existence result rather than the general
   direct method;
-- make the Fourier eigenfunction solution the complete core of Chapter 23;
+- make the Fourier eigenfunction solution the complete core of Chapter 22;
 - follow Fourier with a second explicit system: Legendre as a project or the
   harmonic oscillator, with Hermite completeness paid in Fourier;
 - state the compact spectral theorem only in Looking Forward;

@@ -39,8 +39,12 @@ shortest viable observer route leads to periodic distributions. Its guiding
 slogan is **complete worlds remain accessible when simple objects are
 dense**, explicitly recalling finite decimals and $\mathbb Q\subset\mathbb
 R$. The former core chapters on Arzelà–Ascoli and weak subsequential
-compactness have been removed. The exact observer-to-distributions joint,
-the order of the density theorems and final chapter numbering remain open.
+compactness have been removed. The working six-chapter shape is Spaces;
+Completing the Integral; Completing Spaces; Infinite-Dimensional Geometry;
+From Coordinates to the Whole Space; Beyond Functions. Density and the one
+elementary extension theorem live in Completing Spaces and then recur; they
+do not create a separate chapter. The order of the substantial density
+proofs remains open.
 
 `part4-solutions.md` (2026-08-21, lean-core ruling 2026-08-22) records the working architecture for
 Part IV, **Solutions**. It presently has five chapters: ODEs, variational
@@ -65,4 +69,5 @@ survey.
 `decision-lean-second-half.md` (2026-08-22) is the decision record for the
 lean-core ruling. It preserves the discarded compactness architecture,
 explains the reasons for the cuts, records what would justify restoring the
-route, and leaves the exact amount of weak convergence explicitly open.
+route, and records the direct smooth-probe route to distributions without a
+separate weak-convergence chapter.
