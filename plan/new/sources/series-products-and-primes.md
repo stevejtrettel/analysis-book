@@ -16,8 +16,11 @@ that are FALSE or unsafe, however often repeated.
 2/π = (√2/2) · (√(2+√2)/2) · (√(2+√2+√2)/2) · ⋯
 
 - **The first formula in European mathematics to represent an infinite
-  process**, and on the standard account **the first identity in
-  history expressing π as a limit.** CONFIRMED as the standard claim.
+  process** — CONFIRMED (secondary sources) as the standard claim.
+  ⚠ Do NOT say "the first identity in history expressing π as a limit":
+  Madhava's series (~1400, Kerala; see below) is earlier. Every "first"
+  claim about Viète carries the qualifier *in European mathematics*
+  (corrected 2026-10-10, review M7).
 - One source characterises it as marking **the beginning of mathematical
   analysis**. ⚠ ATTRIBUTE, do not assert — this is a historian's
   judgement, not a fact.
@@ -87,7 +90,7 @@ Math. — https://www.koreascience.or.kr/article/JAKO201414938219924.page
   and exactly which results appear in that paper versus later ones.
 - The elementary proof (finite product, iterated Cauchy product, unique
   factorization, squeeze) is standard and needs no citation, but see the
-  ⚠ in `purpose-ch6.md`: **write out the iterated finite Cauchy product**
+  ⚠ in `part1/arithmetic-of-the-infinite.md`: **write out the iterated finite Cauchy product**
   before the block rests on it.
 - Ch 4's product inequality Π(1+xᵢ) ≤ 1/(1−Σxᵢ) for xᵢ ≥ 0, Σxᵢ < 1 is
   standard; verified numerically here. ⚠ Confirm the exact hypotheses as

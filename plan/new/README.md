@@ -1,73 +1,114 @@
-# New outline
+# The live plan
 
-Fresh outlining for the rebuild starts here. Source layers and per-chapter
-authority verdicts: `../MAP.md`.
+The current plan for *Reaching for Infinity*. Older planning layers, and
+what to trust in them, are mapped in `../MAP.md`. Nothing here is
+compiled.
 
-Goals-first workflow: each Part I chapter gets a `purpose-chN.md`
-(Goals / Story / Ledger / Status), adjudicated *before* its section
-list is written. Content earns its place only by serving a named goal
-or the story, or by being a named debt. Chapter shapes: `part1-chapters.md`.
+Fall 2026 priority: **Parts I–II**. Parts III–IV are parked; topics that
+exist only because Parts III–IV need them are potential cuts, not cuts.
 
-`sources/` holds research-verification docs: sourcing for historical
-and etymological claims, with ⚠ VERIFY flags for anything needing a
-library check before it is quoted in print.
+## Rules: state vs log
 
-Each purpose file's Status section is the authoritative list of open
-decisions for that chapter. To see everything open, read the Status
-sections of `purpose-ch0.md` through `purpose-ch13.md` — the full
-set now exists (Ch 8–13 are Continuity, Differentiation, Integration,
-The Calculus, Elementary Functions, Pi under the seven-chapter
-Part II). Note: `purpose-ch11.md` and `purpose-ch12.md` are
-PROVISIONAL DRAFTS awaiting Steve's revision pass; the others carry
-adjudicated status as marked in their headers.
+The plan separates **what is true now** from **how we got here**.
 
-`part2-chapters.md` (2026-08-21) is the shape-level authority for
-Part II: seven chapters (Functions / Continuity / Differentiation /
-Integration / The Calculus / Elementary Functions / Pi), the
-April-outline coverage table, audit findings, and open joints.
+- **State files** say what the book/part/chapter *is*, in the present
+  tense. No dates, no strikethrough, no "REVISED," no session notes.
+  Everything in a state file is DECIDED unless marked otherwise.
+- **`LOG.md`** — the single, append-only decision log, with scope tags
+  (`[book]`, `[I]`, `[II]`, `[III/IV]`, `[thread: …]`). Each entry:
+  what was decided, what it superseded, why, and where it now lives.
+- **`OPEN.md`** — the single registry of open questions, with IDs and
+  owners. State files mark the spot with the ID (e.g. "OPEN `comp-1`").
+- **`VERIFY.md`** — the single queue of source checks and proof
+  write-outs. State files mark the spot with "⚠ `V-…`".
+- **Changing a decision**: edit the state file, append one line to
+  `LOG.md`, and delete or update the `OPEN.md` item. A decision that is
+  only in the log is not a decision.
+- **Declined alternatives** stay in the state file as one line each
+  ("Declined: X — reason"). They are guardrails against re-proposal, not
+  history.
+- **Status vocabulary**: DECIDED (the default, unmarked) · LEAN (a working
+  preference, not yet ruled) · OPEN (see `OPEN.md`) · DECLINED.
+- **Steve's words** stay in state files wherever they define an idea,
+  marked (Steve).
+- **Names, not numbers.** Chapter files are named by slug, matching the
+  folders in `book/`. Inside the plan, prefer slugs or working labels to
+  chapter numbers, which change. Citations to the *April* outline use its
+  own numbering and say so ("April §1.5").
+- **Content rule** (all chapter files): a section, example or exercise
+  earns its place only by serving a named goal or the story, or by being a
+  named debt.
+- **Labels are not titles.** Every chapter and part name in the plan is a
+  content shorthand. Titles are Steve's, in his voice, at drafting time.
 
-`part2-scope-and-daniell.md` remains the non-decisional planning ledger
-behind it: the move of the Daniell integral to Part III (now the
-standing premise), the theory and example ledgers for section-level
-planning, and the architecture questions — several of which
-`part2-chapters.md` now answers, as marked there.
+## Layout
 
-`part3-spaces.md` (2026-08-21, lean-core ruling 2026-08-22) captures the new
-Part III architecture: functions become points, the integral creates the
-$L^1/L^2$ world, Hilbert coordinates make functions calculable, and the
-shortest viable observer route leads to periodic distributions. Its guiding
-slogan is **complete worlds remain accessible when simple objects are
-dense**, explicitly recalling finite decimals and $\mathbb Q\subset\mathbb
-R$. The former core chapters on Arzelà–Ascoli and weak subsequential
-compactness have been removed. The working six-chapter shape is Spaces;
-Completing the Integral; Completing Spaces; Infinite-Dimensional Geometry;
-From Coordinates to the Whole Space; Beyond Functions. Density and the one
-elementary extension theorem live in Completing Spaces and then recur; they
-do not create a separate chapter. The order of the substantial density
-proofs remains open.
+| Path | Kind | What |
+|---|---|---|
+| `thesis.md` | state | The founding document. Needs a pass for the four-part book (`book-1`, `book-2`). |
+| `part1/overview.md` | state | Part I shape: identity, border with Part II, exit contract, design rules, strands. |
+| `part1/notation.md` … `part1/arithmetic-of-the-infinite.md` | state | One file per Part I chapter (slugs below). |
+| `part2/overview.md` | state | Part II shape: the seven chapters, the five acts, the border with Part III, part-wide policies, threads. |
+| `part2/functions.md` … `part2/pi.md` | state | One file per Part II chapter (slugs below). |
+| `threads/exponential.md` | state | The exponential thread: through-line, construct-then-reverse, the Part II reversal. |
+| `threads/measurement-axioms.md` | state | Axiomatic length and area: axioms, spine, named debts, Ch 2's trig track. |
+| `LOG.md`, `OPEN.md`, `VERIFY.md` | log / queues | As above. |
+| `sources/` | reference | Research verification for historical claims, with ⚠ flags and TRAPS lists. |
+| `../review-2026-10.md` | reference | The October 2026 plan review (a snapshot; item IDs cited across these files). |
+| `../archive/` | history | Superseded files, kept for their reasoning. |
 
-`part4-solutions.md` (2026-08-21, lean-core ruling 2026-08-22) records the working architecture for
-Part IV, **Solutions**. It presently has five chapters: ODEs, variational
-problems, eigenfunction expansion, Fourier transform, and generalized /
-fundamental solutions. Peano, the general direct method and the proof of the
-compact spectral theorem are no longer core. Fourier is completed
-explicitly; Legendre as a project and the quantum harmonic oscillator are
-the two live possibilities for a second explicit spectral system. The
-variational route keeps one quadratic Riesz existence theorem in the single
-zero-boundary energy completion demanded by the problem, without developing
-the general direct method or a Sobolev scale.
+Part I chapter slugs (= `book/part1/<slug>/`): `notation` (unnumbered
+opener, in `book/frontmatter/`), `measurement` (Ch 1), `completeness`
+(Ch 2), `limits` (Ch 3), `convergence` (Ch 4), `general-sequences` (Ch 5),
+`arithmetic-of-the-infinite` (Ch 6).
 
-`scope-parts3-4.md` (2026-08-21) is the cross-part difficulty and scope
-charter for **Spaces** and **Solutions**. It fixes the small set of
-load-bearing abstractions and concrete spaces, gives a restricted route for
-each later chapter, separates the core lecture path from the optional
-compact-spectral path, records how broader theories may be acknowledged
-without entering the proofs, and supplies warning signs and a drafting
-audit for preventing the second half from becoming a compressed graduate
-survey.
+Part II chapter slugs (= `book/part2/<slug>/`): `functions` (Ch 7),
+`continuity` (Ch 8), `differentiation` (Ch 9), `integration` (Ch 10),
+`the-calculus` (Ch 11), `elementary-functions` (Ch 12), `pi` (Ch 13).
 
-`decision-lean-second-half.md` (2026-08-22) is the decision record for the
-lean-core ruling. It preserves the discarded compactness architecture,
-explains the reasons for the cuts, records what would justify restoring the
-route, and records the direct smooth-probe route to distributions without a
-separate weak-convergence chapter.
+## Migration status
+
+- **Migrated (2026-10-10)**: book level, Parts I and II, both threads.
+- **Not yet migrated — older format** (decisions, dated notes and open
+  lists mixed in each file): `part3-spaces.md`, `part4-solutions.md`,
+  `scope-parts3-4.md`, `decision-lean-second-half.md` — Parts III–IV,
+  parked for fall.
+
+### Old filenames → new homes
+
+Older files and the archive still cite the old names.
+
+| Old file | Now |
+|---|---|
+| `part1-philosophy.md`, `part1-chapters.md` | `part1/overview.md` (+ chapter files) |
+| `purpose-ch0.md` | `part1/notation.md` |
+| `purpose-ch1.md` | `part1/measurement.md` |
+| `purpose-ch2.md` | `part1/completeness.md` |
+| `purpose-ch3.md` | `part1/limits.md` |
+| `purpose-ch4.md` | `part1/convergence.md` |
+| `purpose-ch5.md` | `part1/general-sequences.md` |
+| `purpose-ch6.md` | `part1/arithmetic-of-the-infinite.md` |
+| `exponential-thread.md` | `threads/exponential.md` |
+| `axiomatic-measurement.md` | `threads/measurement-axioms.md` |
+| `axiomatic-functions.md` | archived; live items → `OPEN.md` (`book-5`, `exp-*`) |
+| `coverage-april-to-new.md` | archived (a finished migration ledger) |
+| `part2-chapters.md` | `part2/overview.md` (+ chapter files) |
+| `purpose-ch7.md` | `part2/functions.md` |
+| `purpose-ch8.md` | `part2/continuity.md` |
+| `purpose-ch9.md` | `part2/differentiation.md` |
+| `purpose-ch10.md` | `part2/integration.md` |
+| `purpose-ch11.md` | `part2/the-calculus.md` |
+| `purpose-ch12.md` | `part2/elementary-functions.md` |
+| `purpose-ch13.md` | `part2/pi.md` |
+| `part2-scope-and-daniell.md` | archived (pre-decision ledger; its theory and example tables remain useful reference) |
+
+Originals: `../archive/new-2026-08/` (Part I, threads) and
+`../archive/new-2026-08-part2/` (Part II).
+
+## Where to start
+
+1. `thesis.md` — what the book is for.
+2. `part1/overview.md` / `part2/overview.md` — the shape of each part.
+3. The chapter file you are working on, then `OPEN.md` for its open
+   items.
+4. `LOG.md` only when you need to know why something is the way it is.

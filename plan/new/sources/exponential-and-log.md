@@ -252,7 +252,7 @@ indicate Chapter VII.
   be Euler's §116 line for line, with that one step licensed. Primary
   text confirmed above.
 
-⚠ The Newton quote flagged in `purpose-ch6.md` ("infinite series are the
+⚠ The Newton quote flagged in `part1/arithmetic-of-the-infinite.md` ("infinite series are the
 decimals of algebra") is NOT verified — it is a paraphrase in
 circulation. Find the actual sentence in *De analysi* or the *Method of
 Fluxions* before using it, or drop it.
@@ -326,7 +326,7 @@ committing to it in print.
 - **Oresme, *Questiones super geometriam Euclidis*** (~1350, dated by
   Grant): the block-grouping proof of harmonic divergence, alongside a
   treatment of geometric series. CONFIRMED — this clears the ⚠ flag
-  standing in `purpose-ch3.md`. Note Oresme now appears twice in the
+  standing in `part1/limits.md`. Note Oresme now appears twice in the
   book (fractional exponents, harmonic series); worth deciding whether
   that is one character or two mentions.
 

@@ -87,3 +87,29 @@ $$ {#eq-general}
 - Use `log` for natural logarithm throughout (not `ln`)
 - Macros: `\RR`, `\QQ`, `\ZZ`, `\NN`, `\CC`, `\FF`, `\ep` (for ε) — defined in
   `latex/macros.tex`, shared by print and web
+
+## Writing Conventions (from the April 2026 campaign)
+
+Carried over from `plan/archive/claude-notes.md` when it was archived
+(2026-10-10). These are the session log's style rules that still stand.
+
+- **★ marks optional material**: a `★` prefix on a section title marks a
+  terminal or optional section (also used for optional guided exercises
+  and homework series).
+- **"(Exercise)" suffix** for results stated in the text whose proof the
+  student supplies (see Inline Exercises above).
+- **Bold is for vocabulary**, never for encoding prose intent.
+- **Discursive subsections may be all prose.** A synthesis subsection
+  ("Significance" and the like) needs no forced block scaffolding.
+- **No logical forward references.** A result the text uses is proved
+  where it is used (or earlier); it may be re-proved later in a better
+  way. Narrative forward pointers ("doors," named debts) are fine — they
+  promise, they don't borrow.
+- **Each warning motivates the next rescue**: a counterexample is placed
+  immediately before the theorem whose hypothesis it explains (April
+  pattern: the zigzag before dominated convergence, xⁿ before Abel).
+
+Open, not a convention: whether the dominated-convergence-for-series
+theorem is called Tannery's theorem in the text (April's convention was
+"dominated convergence" throughout, Tannery only in a historical note) —
+`plan/new/OPEN.md`, `arith-3`.

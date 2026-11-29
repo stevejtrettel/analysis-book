@@ -50,11 +50,11 @@ Book:
   and updated to the new directive syntax.
 - `latex/macros.tex` — the shared macro file (print and web read the
   same file); holds `\RR`, `\QQ`, `\ep`, etc.
-- `claude-notes.md` — the Quarto-era session log. Its *content*
-  decisions (outline workflow, environment conventions, per-chapter
-  state, style rules like the ★ terminal-section convention) are still
-  the record; its tooling references (Quarto, .qmd rendering) are
-  obsolete.
+- `plan/archive/claude-notes.md` — the Quarto-era session log, archived
+  2026-10-10. Its surviving style rules (★ for terminal/optional
+  sections, etc.) are now in `design/conventions.md`; some of its Key
+  Decisions were later reversed. Current decisions live in `plan/new/`,
+  whose `LOG.md` is the decision log going forward.
 
 ## Running it
 

@@ -9,13 +9,14 @@ blurb: >-
 
 # Four parts: Numbers (Ch 1-6), Functions (Ch 7-13), Spaces (Ch 14-19),
 # Solutions (Ch 20-24). The one-semester course this year is Parts I-II.
-# Shape authorities: plan/new/part1-chapters.md, part2-chapters.md,
-# part3-spaces.md, part4-solutions.md, with per-chapter purpose-chN.md
-# files for Parts I-II and plan/new/scope-parts3-4.md for the later half.
+# Shape authorities: plan/new/part1/overview.md and plan/new/part2/overview.md
+# (one file per chapter beside each, named by the slugs below), and
+# plan/new/part3-spaces.md, part4-solutions.md, scope-parts3-4.md for the
+# later half.
 # Chapter titles below are the PLAN'S INTERNAL SHORTHANDS, not titles.
 
 # Unnumbered front matter: no chapter number, roman folios in print, its own
-# group at the top of the contents. Notation is plan/new/purpose-ch0.md.
+# group at the top of the contents. Notation is plan/new/part1/notation.md.
 frontmatter:
   - frontmatter/preface/index.md
   - frontmatter/notation/index.md

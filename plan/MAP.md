@@ -34,23 +34,29 @@ skeleton history stubs. Theorem-block conventions were carried forward to
   `04-convergence/05-archimedes-pi.md` was rewritten the morning of
   Aug 18, 2026 — the newest content in the repo. Ch 10 has only one orphan
   exercise; Ch 11–15 were never outlined.
-- **`new/`** — the new plan, live since Aug 18, 2026. `thesis.md`
-  (founding document), `part1-philosophy.md`, `part1-chapters.md`
-  (Part I = unnumbered notation opener + six chapters; Ch 1 split,
-  MCT inversion), the two axiomatic designs, `purpose-chN.md` files
-  (Goals/Story/Ledger/Status per chapter, adjudicated before section
-  lists — the goals-first workflow), and `sources/` (research
-  verification with ⚠ VERIFY flags). Start at its `README.md`.
-
-Session decisions from the April campaign are logged in `claude-notes.md`
-(repo root) — its content decisions still stand; its Quarto tooling
-references do not.
+- **`new/`** — the live plan, since Aug 18, 2026. Since 2026-10-10 it
+  separates current state from history: state files (`thesis.md`,
+  `part1/`, `threads/`) hold current decisions only; `new/LOG.md` is the
+  single decision log; `new/OPEN.md` and `new/VERIFY.md` are the queues.
+  Parts I–II are migrated to this format; the Part III–IV files are
+  still in the older format. Start at its `README.md`.
+- **`archive/`** — superseded files, kept for their reasoning:
+  `archive/new-2026-08/` (the pre-migration Part I plan files and the
+  axiomatic designs), `archive/new-2026-08-part2/` (the pre-migration
+  Part II files) and `archive/claude-notes.md` (the April session
+  log). claude-notes' Key Decisions are NOT all current — several were
+  reversed (see `new/LOG.md`, 2026-08-21); its surviving style
+  conventions are now in `design/conventions.md`.
 
 ## Newest version of each thing
 
+This table ranks the *legacy* layers against each other (as of
+2026-08-18). Wherever the live plan (`new/`) covers a topic, the live plan
+wins; the legacy layers are its quarry.
+
 | Thing | Newest version | Supersedes |
 |---|---|---|
-| Book structure (parts, chapters) | `book/book.yml` (Aug) + Apr decisions in `claude-notes.md` | Dec structures in both master docs |
+| Book structure (parts, chapters) | `book/book.yml` + the live plan (`new/`) | Dec structures in both master docs |
 | Ch 1–7, 9 content | the 2026 outlines | Dec per-chapter plans, `overview.md` chapters |
 | Ch 8 content | 2026 outline for structure; **Dec plan still newest for proofs & exercises** (outline left them TBD) | — |
 | Ch 10 content | the **Dec plan** (near-draft, 25 exercises) — nothing newer exists | its condensation in `2025-chapters/10-…` |
@@ -58,7 +64,7 @@ references do not.
 | §4.5 Archimedes' π | the **Aug 18** files (outline + chapter file share block ids) | April version |
 | Historical preludes | 2026 outline `00-history` files (Ch 1–9 only) | Dec 16 `historical-intros-plan.md` (still the only material for Ch 10–15) |
 | Part intros | 2026 `part1.md` / `part2.md`; Part III has none | — |
-| Conventions | `design/conventions.md` (Apr content, Aug syntax) + claude-notes style rules | conventions in the Dec 17 doc |
+| Conventions | `design/conventions.md` (Apr content, Aug syntax; claude-notes style rules folded in 2026-10-10) | conventions in the Dec 17 doc |
 | Narrative threads | Dec 29, never updated — math right, chapter placements stale | — |
 | Philosophy statement | only in the Dec 17 doc — never rewritten, keep for that alone | — |
 
@@ -74,8 +80,10 @@ Functions (elsewhere "Distributions").
 
 ## Using the docs: what to open, what to distrust
 
-**Deciding the new plan's shape** — open `claude-notes.md` (Key Decisions +
-Part III discussion) and `2025-plans/overview.md` for chapter arcs.
+**Deciding the new plan's shape** — the live plan is `new/` (start at its
+README). For older context: `archive/claude-notes.md` (Key Decisions — some
+since reversed, see `new/LOG.md` — and the Part III discussion) and
+`2025-plans/overview.md` for chapter arcs.
 Distrust: the six title variants above; the Part III structure is explicitly
 unresolved — the "unplaced topics" list ending
 `2025-plans/part3-ideas/part_iii_outline.md` is the open agenda.
@@ -120,7 +128,7 @@ placeholder for them).
 stub exercise); `reaching-for-infinity-overview.md` for the philosophy
 statement.
 
-## Path translation (for claude-notes.md and older docs)
+## Path translation (for `archive/claude-notes.md` and older docs)
 
 | Old path | Now |
 |---|---|

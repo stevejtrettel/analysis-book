@@ -1,8 +1,12 @@
 # Reaching for Infinity — Goal and Thesis
 
 The founding document of the new plan (third edition). Every part plan,
-chapter plan, and prelude gets tested against this. Drafted 2026-08-18 from
-discussion; wording below is a draft for Steve to knock into his own words.
+chapter plan, and prelude gets tested against this. The wording below is a
+draft for Steve to knock into his own words.
+
+Pending: this document predates the four-part book. Whether the fall book
+is Parts I–II as a complete arc, and whether the thesis covers Parts
+III–IV, are OPEN (`OPEN.md`: `book-1`, `book-2`).
 
 ## The goal
 
@@ -75,7 +79,7 @@ them by name.
    only.
 2. **Chapter rhythm: method → language → vindication.** Where possible,
    ancient/classical practice appears *before* the definitions that will
-   certify it (as §2.1 already does: Archimedes' parabola and the
+   certify it (as April §2.1 already does: Archimedes' parabola and the
    Babylonian iteration before ε-N). A chapter with no practice attached
    is a diagnosis, not a fate.
 3. **The constants strands are spine, not enrichment.** √2, π, e — three
@@ -85,7 +89,7 @@ them by name.
 4. **Naming principle:** where a section realizes an ancient program, name
    it for the program ("Measurement of the Circle", not "Archimedes' π").
 5. **Geometry is a stake in the ground.** Length and area defined via
-   polygons early (currently §1.5) makes ℚ's incompleteness a crisis of
+   polygons early (Ch 1–2's measurement design; April §1.5) makes ℚ's incompleteness a crisis of
    *practice* — we cannot say what the diagonal measures — not of
    philosophy.
 
